@@ -1,0 +1,12 @@
+distribution,edition,version,locale,locale_origin,sha256,windows_build,gpu_driver,runtime_status,evidence,notes
+retail,base,1.00,unknown,unknown,,,,NOT_TESTED,,Target only; verify build
+retail,base,1.01,unknown,unknown,,,,NOT_TESTED,,Target only; verify build
+retail,base,1.02,unknown,unknown,,,,NOT_TESTED,,Target only; verify build
+retail,base,1.03,unknown,unknown,,,,NOT_TESTED,,Target only; verify build
+retail,bonus,2.01,unknown,unknown,,,,NOT_TESTED,,Target only; verify build
+retail,bonus,2.02,unknown,unknown,,,,NOT_TESTED,,Target only; verify build
+retail,gold,unknown,unknown,unknown,,,,NOT_TESTED,,Target only; verify build
+GOG,gold,unknown,en,official,,,,NOT_TESTED,,Clean copy not yet available; verify build
+GOG,gold,2.1.0.61,de,unofficial-localization,472ee66354a8a17b9366484d5b7c30aee435eed5df3caebd09ab56af4f86d7e9,,,NOT_TESTED,docs/BUILD_FINDINGS.md,GOG copy modified by unofficial fan patch; static inspection only; version is the GOG installer version
+official,editor,unknown,unknown,unknown,,,,NOT_TESTED,,Target only; verify build
+other,official-localization,unknown,unknown,official,,,,NOT_TESTED,,Discover every localized distribution

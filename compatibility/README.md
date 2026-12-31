@@ -1,0 +1,4 @@
+# Compatibility register / Kompatibilitätsregister
+Each row is a target, not a verified compatibility claim. Expand into separate rows per actual build, SHA-256, locale, operating system and hardware/test record. Preserve historical unknowns until evidence. Do not fill missing hashes or assert locale lists by inference. The official editor and user content are tracked separately. `locale_origin` separates official languages from fan patches (`unofficial-localization`); `evidence` links the finding or test report.
+
+Deutsch: Jede Zeile ist ein Ziel, kein Nachweis. Je tatsächlichem Build, Hash, Sprache, OS und Testdatensatz getrennte Zeilen ergänzen. Unbekanntes nicht erfinden; Editor und eigene Inhalte separat verfolgen. `locale_origin` trennt offizielle Sprachen von Fan-Patches (`unofficial-localization`); `evidence` verweist auf Befund oder Testbericht.

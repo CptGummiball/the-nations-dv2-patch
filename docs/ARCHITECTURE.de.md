@@ -1,0 +1,4 @@
+# Vorgeschlagene Architektur
+Inventur, möglichst kleine Kompatibilitätskorrekturen und separates optionales Grafikprofil. Native Windows-Umgebung; PE und Laufzeitabhängigkeiten vor Wahl von x86 C++20/CMake/MSVC prüfen. DDrawCompat ist ein Kandidat, nicht enthalten; einzeln gegen Original vergleichen, keine Wrapper blind stapeln. C#/.NET-Launcher und versionierte Konfiguration sind Vorschläge. Keine Hooks oder Offsets ohne Nachweis.
+
+Ablauf: Build und Sprache erkennen → Fingerprint prüfen → Profil auswählen → Backup/minimale Änderungen → mit vorhandener Spielsprache starten → Diagnose → bei Bedarf rückgängig. Unbekannte Builds: melden, keine binärspezifischen Änderungen. Komponenten getrennt in src/, include/, graphics/, launcher/, installer/. Visuelle Verarbeitung nur am vorhandenen Originalspiel; keine Originalgrafiken rekonstruieren.
